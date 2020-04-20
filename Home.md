@@ -51,8 +51,7 @@ layout_lineas=go.Layout(title={'text': 'Importe generado por año'}, #Diccionari
 
 Lo anterior produce la siguiente gráfica
 
-![plotly_graphs_lines](uploads/99a7d9e7f3f129a28411a8107a18c903/plotly_graphs_lines.png)
-
+![plotly_lineas](https://github.com/paupradel/template_tableros/blob/master/assets/wiki/plotly_graphs_lines.png)
 
 ### 2.2 Ejemplo usando ```plotly.express```
 
@@ -74,7 +73,7 @@ figura_pie=px.pie(df,                                 #Dataframe
 
 Lo anterior produce la siguiente gráfica
 
-![plotly_graphs_pie](uploads/dd32633fa81a70a5a38488ef9c1962a4/plotly_graphs_pie.png)
+![plotly_pie](https://github.com/paupradel/template_tableros/blob/master/assets/wiki/plotly_graphs_pie.png)
 
 El dataset que se usó para construir esta gráfica usó años como los nombres de las categorías (```names```) y valores de ventas por cada uno de esos años (```values```),
 
@@ -168,7 +167,7 @@ Obsérvese como al componente ```dcc.Graph``` se le pasa la figura construída m
 
 El bloque anterior de código produce la siguiente web app, que corre en local en la dirección ```http://127.0.0.1:8050/```
 
-![dash_ejemplo](uploads/d909b5c2615c314dda7e0ae88282178b/dash_ejemplo.png)
+![ejemplo_dash](https://github.com/paupradel/template_tableros/blob/master/assets/wiki/dash_ejemplo.png)
 
 En las siguiente secciones se verá como personalizar los tableros reescribiendo el index de HTML y agregando una hoja de estilos de CSS.
 
